@@ -250,7 +250,7 @@ GNU AGPL-3.0-or-later — see [LICENSE](LICENSE).
 
 Part of a portfolio of **governed, AI-native GTM systems** — reference implementations and reusable patterns extracted from a private production stack. In that system this is the tenant-binding + capability-scoping layer the whole stack sits on.
 
-**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)**
+**Full portfolio map → [github.com/kkrlstrm](https://github.com/kkrlstrm)** · Built by [Kai Karlstrom](https://kaikarlstrom.com)
 
 Works with:
 - [knowledge-graph-governance](https://github.com/kkrlstrm/knowledge-graph-governance) — governs writes within a tenant's scope
